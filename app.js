@@ -4,8 +4,6 @@ var path = require('path');
 var favicon = require('serve-favicon');
 var bodyParser = require('body-parser');
 
-var request = require('request');
-
 var routes = require('./routes/index');
 
 var app = express();
@@ -13,8 +11,6 @@ var app = express();
 var env = process.env.NODE_ENV || 'development';
 app.locals.ENV = env;
 app.locals.ENV_DEVELOPMENT = env == 'development';
-
-process.env['NODE_TLS_REJECT_UNAUTHORIZED'] = '0';
 
 // view engine setup
 
