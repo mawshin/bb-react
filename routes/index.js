@@ -1,6 +1,4 @@
 var express = require('express');
-var request = require('request');
-var axios = require ('axios');
 var router = express.Router();
 
 
